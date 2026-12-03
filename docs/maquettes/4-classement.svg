@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="830" viewBox="0 0 1180 830" xmlns:c2pa="http://c2pa.org/manifest">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="40" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#222" text-anchor="start">4 · Classement des poules</text>
+  <rect x="399.0" y="30" width="107.5" height="20" rx="10" fill="#ff7a1a" stroke="none" stroke-width="1"/>
+  <text x="452.75" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">Polling court</text>
+  <text x="40" y="78" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#444" text-anchor="start">Joueurs et spectateurs consultent le classement entre deux matchs · change toutes les 3-5 min · délai 60 s</text>
+  <line x1="40" y1="94" x2="1140" y2="94" stroke="#ddd" stroke-width="1"/>
+  <text x="190.0" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">État normal</text>
+  <rect x="40" y="140" width="300" height="620" rx="28" fill="#fff" stroke="#222" stroke-width="2"/>
+  <rect x="155" y="152" width="70" height="7" rx="3" fill="#222" stroke="none" stroke-width="1"/>
+  <text x="64" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#222" text-anchor="start">14:36</text>
+  <text x="316" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="end">4G ▮▮▮</text>
+  <rect x="50" y="190" width="280" height="38" rx="0" fill="#e4e4e4" stroke="none" stroke-width="1"/>
+  <text x="64" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Buzzer · Classement</text>
+  <rect x="150" y="742" width="80" height="5" rx="2" fill="#222" stroke="none" stroke-width="1"/>
+  <rect x="55" y="242" width="132" height="32" rx="6" fill="#d9d9d9" stroke="#555" stroke-width="1"/>
+  <text x="121.0" y="262.64285714285717" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">Poule A</text>
+  <rect x="193" y="242" width="132" height="32" rx="6" fill="#ffffff" stroke="#555" stroke-width="1"/>
+  <text x="259.0" y="262.64285714285717" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="middle">Poule B</text>
+  <rect x="55" y="290" width="270" height="30" rx="4" fill="#e4e4e4" stroke="none" stroke-width="1"/>
+  <text x="65" y="310" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">#</text>
+  <text x="89" y="310" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">Équipe</text>
+  <text x="215" y="310" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">V</text>
+  <text x="243" y="310" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">D</text>
+  <text x="269" y="310" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">+/-</text>
+  <rect x="55" y="324" width="270" height="32" rx="4" fill="#fff3e8" stroke="#ddd" stroke-width="1"/>
+  <text x="65" y="345" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="89" y="345" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">Dunkers</text>
+  <text x="215" y="345" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">2</text>
+  <text x="243" y="345" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">0</text>
+  <text x="269" y="345" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">+12</text>
+  <text x="317" y="345" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e8449" text-anchor="end">↑</text>
+  <rect x="55" y="360" width="270" height="32" rx="4" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="65" y="381" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">2</text>
+  <text x="89" y="381" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Rebond Club</text>
+  <text x="215" y="381" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="243" y="381" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="269" y="381" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">+3</text>
+  <rect x="55" y="396" width="270" height="32" rx="4" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="65" y="417" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">3</text>
+  <text x="89" y="417" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Paniers Percés</text>
+  <text x="215" y="417" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="243" y="417" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="269" y="417" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">-2</text>
+  <text x="317" y="417" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#c0392b" text-anchor="end">↓</text>
+  <rect x="55" y="432" width="270" height="32" rx="4" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="65" y="453" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">4</text>
+  <text x="89" y="453" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Airball FC</text>
+  <text x="215" y="453" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">0</text>
+  <text x="243" y="453" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">2</text>
+  <text x="269" y="453" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">-13</text>
+  <rect x="51" y="320" width="278" height="148" rx="8" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="327" cy="320" r="11" fill="#ff7a1a" stroke="none" stroke-width="1"/>
+  <text x="327" y="324.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+  <circle cx="47" cy="340" r="11" fill="#ff7a1a" stroke="none" stroke-width="1"/>
+  <text x="47" y="344.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+  <text x="55" y="492" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Mis à jour il y a 20 s</text>
+  <text x="325" y="492" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="normal" fill="#777" text-anchor="end">↻</text>
+  <text x="55" y="522" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#777" text-anchor="start">Prochains matchs</text>
+  <rect x="55" y="532" width="270" height="30" rx="4" fill="#f1f1f1" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="65" y="552" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">15:40 · T2 · Dunkers – Rebond</text>
+  <rect x="55" y="568" width="270" height="30" rx="4" fill="#f1f1f1" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="65" y="588" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">15:55 · T1 · Paniers – Airball</text>
+  <text x="530.0" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">Connexion perdue</text>
+  <rect x="380" y="140" width="300" height="620" rx="28" fill="#fff" stroke="#222" stroke-width="2"/>
+  <rect x="495" y="152" width="70" height="7" rx="3" fill="#222" stroke="none" stroke-width="1"/>
+  <text x="404" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#222" text-anchor="start">14:36</text>
+  <text x="656" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#c0392b" text-anchor="end">✕ pas de réseau</text>
+  <rect x="390" y="190" width="280" height="38" rx="0" fill="#e4e4e4" stroke="none" stroke-width="1"/>
+  <text x="404" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Buzzer · Classement</text>
+  <rect x="490" y="742" width="80" height="5" rx="2" fill="#222" stroke="none" stroke-width="1"/>
+  <rect x="395" y="242" width="270" height="34" rx="6" fill="#fff1e0" stroke="#e08a2e" stroke-width="1"/>
+  <text x="405" y="264" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9a4b00" text-anchor="start">Connexion perdue · classement de 14:32</text>
+  <circle cx="667" cy="242" r="11" fill="#ff7a1a" stroke="none" stroke-width="1"/>
+  <text x="667" y="246.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+  <rect x="395" y="288" width="132" height="32" rx="6" fill="#d9d9d9" stroke="#555" stroke-width="1"/>
+  <text x="461.0" y="308.64285714285717" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">Poule A</text>
+  <rect x="533" y="288" width="132" height="32" rx="6" fill="#ffffff" stroke="#555" stroke-width="1"/>
+  <text x="599.0" y="308.64285714285717" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="middle">Poule B</text>
+  <g opacity="0.45">
+  <rect x="395" y="336" width="270" height="30" rx="4" fill="#e4e4e4" stroke="none" stroke-width="1"/>
+  <text x="405" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">#</text>
+  <text x="429" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">Équipe</text>
+  <text x="555" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">V</text>
+  <text x="583" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">D</text>
+  <text x="609" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start">+/-</text>
+  <rect x="395" y="370" width="270" height="32" rx="4" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="405" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="429" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Dunkers</text>
+  <text x="555" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">2</text>
+  <text x="583" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">0</text>
+  <text x="609" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">+12</text>
+  <text x="657" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e8449" text-anchor="end">↑</text>
+  <rect x="395" y="406" width="270" height="32" rx="4" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="405" y="427" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">2</text>
+  <text x="429" y="427" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Rebond Club</text>
+  <text x="555" y="427" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="583" y="427" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="609" y="427" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">+3</text>
+  <rect x="395" y="442" width="270" height="32" rx="4" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="405" y="463" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">3</text>
+  <text x="429" y="463" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Paniers Percés</text>
+  <text x="555" y="463" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="583" y="463" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">1</text>
+  <text x="609" y="463" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">-2</text>
+  <text x="657" y="463" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#c0392b" text-anchor="end">↓</text>
+  <rect x="395" y="478" width="270" height="32" rx="4" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="405" y="499" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">4</text>
+  <text x="429" y="499" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Airball FC</text>
+  <text x="555" y="499" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">0</text>
+  <text x="583" y="499" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">2</text>
+  <text x="609" y="499" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">-13</text>
+  </g>
+  <text x="395" y="538" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9a4b00" text-anchor="start">Mis à jour il y a 3 min</text>
+  <text x="665" y="538" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="normal" fill="#777" text-anchor="end">↻</text>
+  <text x="395" y="568" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#777" text-anchor="start">Prochains matchs</text>
+  <rect x="395" y="578" width="270" height="30" rx="4" fill="#f1f1f1" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="405" y="598" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">15:40 · T2 · Dunkers – Rebond</text>
+  <rect x="395" y="614" width="270" height="30" rx="4" fill="#f1f1f1" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="405" y="634" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start">15:55 · T1 · Paniers – Airball</text>
+  <circle cx="741" cy="150" r="11" fill="#ff7a1a" stroke="none" stroke-width="1"/>
+  <text x="741" y="154.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+  <text x="760" y="155" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Tableau rafraîchi par polling</text>
+  <text x="760" y="174" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Une requête toutes les 30 s (toutes les 2 min si</text>
+  <text x="760" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">l'onglet est en arrière-plan, et tout de suite quand on</text>
+  <text x="760" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">y revient). Si rien n'a changé, le serveur répond 304</text>
+  <text x="760" y="228" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Not Modified grâce à l'ETag : rien n'est retéléchargé.</text>
+  <circle cx="741" cy="262" r="11" fill="#ff7a1a" stroke="none" stroke-width="1"/>
+  <text x="741" y="266.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+  <text x="760" y="267" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Perception du changement</text>
+  <text x="760" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">La ligne qui a bougé est surlignée 2 s, avec une flèche</text>
+  <text x="760" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">↑ / ↓. « Mis à jour il y a 20 s » reste toujours</text>
+  <text x="760" y="322" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">visible : l'utilisateur sait de quand date l'info. ↻</text>
+  <text x="760" y="340" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">permet de forcer le rafraîchissement.</text>
+  <circle cx="741" cy="374" r="11" fill="#ff7a1a" stroke="none" stroke-width="1"/>
+  <text x="741" y="378.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+  <text x="760" y="379" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Connexion perdue</text>
+  <text x="760" y="398" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">Rien d'urgent ici : bandeau discret, dernier classement</text>
+  <text x="760" y="416" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">connu affiché avec son heure, aucune action bloquée. Le</text>
+  <text x="760" y="434" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#333" text-anchor="start">polling reprend tout seul au retour du réseau.</text>
+  <rect x="40" y="786" width="34" height="20" rx="4" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="84" y="801" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="start">Zone mise à jour en direct</text>
+  <circle cx="280" cy="796" r="11" fill="#ff7a1a" stroke="none" stroke-width="1"/>
+  <text x="280" y="800.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">n</text>
+  <text x="298" y="801" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="start">Annotation</text>
+  <rect x="400" y="786" width="34" height="20" rx="4" fill="#fff1e0" stroke="#e08a2e" stroke-width="1"/>
+  <text x="444" y="801" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="start">État « connexion perdue »</text>
+  <rect x="630" y="786" width="34" height="20" rx="4" fill="#f1f1f1" stroke="#9a9a9a" stroke-width="1" opacity="0.45"/>
+  <text x="674" y="801" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="start">Grisé = dernier état connu</text>
+  <text x="1140" y="801" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#999" text-anchor="end">Buzzer · wireframe basse fidélité</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphZTEzM2Q4NS04M2RmLTQyMTMtOTBjNy1lOTg3ZjMzNjU5YTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOimDeRZhiEqUwf+EiPTk5YAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiZDFjNjEyMi0xM2NiLTRjODUtOGI3ZS00ZTJkYjljMzIxYWRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoCQtSNOd4H9/hvftQcFPRUgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggYe/ADuDtJFVLpQnQoGlEoV4dz0xJG4dt6RU63oYVVH6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaI1k44L6KyeRBczpzDL9ePwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGGBOUWD0SaVvPs6SsTxbPUc2a2mYWbKz3/7KidQqvteZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVW5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFlMTMzZDg1LTgzZGYtNDIxMy05MGM3LWU5ODdmMzM2NTlhOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjMwZTdiZDgzLTFiMWItNDZiMy05YmUwLWRjNWRmZDQzYWZkYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBh78AO4O0kVUulCdCgaUShXh3PTEkbh23pFTrehhVUfqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg9wChfWqUT9fafdEqW954m8tzaz4dbMmjUldvZyvQn8yiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggV1tL1Mab1Ra0wURQzs1DR10qtUOY5GyyR1KXbghHGb10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNB2BmCdQvfp3ebJU5CZ1NW1g3dehnCMGyX0wn4x1H3/EjEj5hRz9+RH7rOAESgOqdw9sYSnvWyggyGzfkZImyI=</c2pa:manifest></metadata></svg>

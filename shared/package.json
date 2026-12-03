@@ -1,0 +1,9 @@
+{
+  "name": "@buzzer/shared",
+  "private": true,
+  "type": "module",
+  "description": "Types et helpers partagés entre le serveur et le client",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

@@ -1,0 +1,214 @@
+:root {
+  --bg: #10131a;
+  --panel: #1a1f2b;
+  --border: #2c3344;
+  --text: #e8ebf2;
+  --muted: #8b93a7;
+  --accent: #ff7a1a;
+  --live: #ff4d4d;
+  --ok: #3ccf8e;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+h1 small {
+  color: var(--muted);
+  font-size: 0.5em;
+  font-weight: normal;
+}
+
+h2,
+h3 {
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1rem;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.panel.wide {
+  grid-column: 1 / -1;
+}
+
+.panel header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel footer,
+.muted {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Badge de la technique utilisée : pratique pour la démo à l'oral. */
+.tech {
+  background: var(--accent);
+  color: #000;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* État « connexion perdue » : bandeau + contenu grisé (dernier état connu). */
+.banner {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  background: #4a2a12;
+  color: #ffc48f;
+  font-size: 0.85rem;
+}
+
+.stale {
+  opacity: 0.5;
+}
+
+.error {
+  color: var(--live);
+}
+
+.courts,
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.cards {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+}
+
+.score {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.score span:last-child {
+  text-align: right;
+}
+
+.score strong {
+  font-size: 1.4rem;
+}
+
+.score.big {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+/* Mise à jour en direct : un flash orange. */
+.flash {
+  animation: flash 1s ease-out;
+}
+
+@keyframes flash {
+  from {
+    background: rgba(255, 122, 26, 0.35);
+  }
+  to {
+    background: transparent;
+  }
+}
+
+.convocation {
+  margin: 0;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  font-weight: 600;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.3rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.room {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.scorer,
+.tribune {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chat {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 180px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: var(--text);
+  background: #252b3a;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.35rem 0.7rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent);
+}

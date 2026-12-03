@@ -1,0 +1,24 @@
+{
+  "name": "buzzer",
+  "private": true,
+  "type": "module",
+  "description": "Buzzer : l'app des tournois de basket 3x3 amateurs en direct (projet Web temps réel)",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev -w server\" \"npm run dev -w client\"",
+    "simulate": "npm run simulate -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client",
+    "build": "npm run build -w client"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "typescript": "^7.0.2"
+  }
+}

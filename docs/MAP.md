@@ -27,7 +27,7 @@ Node requis : `^20.19.0 || >=22.12.0` (contrainte de Vite).
 ├─ AGENTS.md / CLAUDE.md   consignes pour les assistants IA
 ├─ docs/
 │  ├─ MAP.md               ce fichier
-│  └─ maquettes/           wireframes SVG des 6 fonctionnalités + README
+│  └─ maquettes/           wireframes des 6 fonctionnalités : SVG (modifiable) + PNG (présentation)
 ├─ shared/src/index.ts     types et helpers partagés (messages réseau, chrono)
 ├─ server/
 │  ├─ src/index.ts         bootstrap Fastify + route admin de convocation
